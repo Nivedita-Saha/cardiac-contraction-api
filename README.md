@@ -26,3 +26,40 @@ POST /predict
   "speed": 1.2,
   "contraction_duration": 0.45
 }
+## Live API Endpoint
+
+POST request:
+
+https://03o42ladci.execute-api.eu-west-2.amazonaws.com/prod/predict
+
+Example curl test:
+
+curl -X POST "https://03o42ladci.execute-api.eu-west-2.amazonaws.com/prod/predict" \
+-H "Content-Type: application/json" \
+-d '{"amplitude":0.2,"speed":2.5,"contraction_duration":0.9}'
+
+
+## Example Output
+
+```json
+{
+ "prediction":"disease",
+ "confidence":"high",
+ "score":8
+}
+```
+
+## Tech Stack
+
+Python  
+AWS Lambda  
+API Gateway  
+AWS CLI  
+Git  
+GitHub  
+
+## Author
+
+Nivedita Saha  
+MSc Data Science – Keele University  
+Research focus: AI for cardiac disease detection
